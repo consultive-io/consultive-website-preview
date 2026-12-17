@@ -256,6 +256,8 @@ a.cx-chip:hover { border-color: var(--cx-accent-ink); }
 .cx-nav { display: flex; align-items: center; flex: 1; gap: 16px; }
 .cx-nav__list { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0 auto; padding: 0; }
 .cx-nav__item { position: static; }
+.cx-nav__link, .cx-nav__cta .cx-btn { white-space: nowrap; }
+@media (min-width: 1181px) and (max-width: 1360px) { .cx-nav { gap: 8px; } .cx-nav__list { gap: 0; } .cx-nav__link { padding: 8px 9px; font-size: .9rem; } .cx-nav__cta .cx-btn { padding-left: 16px; padding-right: 16px; } }
 .cx-nav__link {
   display: inline-flex; align-items: center; gap: 4px;
   min-height: 44px; padding: 8px 14px; border-radius: var(--cx-r-sm);
@@ -306,7 +308,7 @@ html:not(.cx-js) .cx-nav__item:focus-within > .cx-mega { display: block; }
 .cx-mega__foot .cx-link { font-size: .875rem; }
 
 /* Header: tablet and mobile */
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
   /* backdrop-filter would trap the fixed menu panel inside the header bar, so use solid white here */
   .cx-header { background: var(--cx-white); -webkit-backdrop-filter: none; backdrop-filter: none; }
   .cx-header__toggle { display: inline-flex; }
@@ -721,7 +723,7 @@ a.cx-card:hover .cx-card__more .cx-icon { transform: translateX(3px); }
   root.setAttribute('data-cx-kit', '');
   root.classList.add('cx-js');
 
-  var desktop = window.matchMedia('(min-width: 1081px)');
+  var desktop = window.matchMedia('(min-width: 1181px)');
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   function initHeader(header) {
@@ -1100,6 +1102,53 @@ a.cx-card:hover .cx-card__more .cx-icon { transform: translateX(3px); }
         </li>
 
         <li class="cx-nav__item"><a class="cx-nav__link" href="../industries.html">Industries</a></li>
+        <!-- Resources -->
+        <li class="cx-nav__item cx-has-mega">
+          <button class="cx-nav__link" type="button" aria-expanded="false" aria-controls="cx-mega-resources">
+            Resources <svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-chevron"></use></svg>
+          </button>
+          <div class="cx-mega" id="cx-mega-resources">
+            <div class="cx-mega__inner">
+              <div class="cx-mega__grid">
+                <div class="cx-mega__col">
+                  <p class="cx-mega__label">Free checks</p>
+                  <ul>
+                    <li><a class="cx-mega__link" href="../erp-need-check.html"><svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-search"></use></svg><span><strong>ERP Need Check</strong><span>Outgrown spreadsheets?</span></span></a></li>
+                    <li><a class="cx-mega__link" href="../erp-readiness-check.html"><svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-gauge"></use></svg><span><strong>ERP Readiness Check</strong><span>Ready for ERP?</span></span></a></li>
+                    <li><a class="cx-mega__link" href="../erp-project-sizer.html"><svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-layers"></use></svg><span><strong>ERP Project Sizer</strong><span>Small, medium or large?</span></span></a></li>
+                  </ul>
+                </div>
+                <div class="cx-mega__col">
+                  <p class="cx-mega__label">Learn</p>
+                  <ul>
+                    <li><a class="cx-mega__link" href="../insights.html"><svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-doc"></use></svg><span><strong>Guides</strong><span>Plain-language ERP guides</span></span></a></li>
+                    <li><a class="cx-mega__link" href="../erp-implementation-playbook.html"><svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-flow"></use></svg><span><strong>Implementation Playbook</strong><span>Seven phases, step by step</span></span></a></li>
+                    <li><a class="cx-mega__link" href="../glossary.html"><svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-list"></use></svg><span><strong>ERP Glossary</strong><span>Terms in plain words</span></span></a></li>
+                  </ul>
+                </div>
+                <div class="cx-mega__col">
+                  <p class="cx-mega__label">Tools</p>
+                  <ul>
+                    <li><a class="cx-mega__link" href="../odoo-app-finder.html"><svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-box"></use></svg><span><strong>Odoo App Finder</strong><span>Which apps fit you?</span></span></a></li>
+                    <li><a class="cx-mega__link" href="../erp-vendor-scorecard.html"><svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-target"></use></svg><span><strong>Vendor Scorecard</strong><span>Compare options fairly</span></span></a></li>
+                    <li><a class="cx-mega__link" href="../templates.html"><svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-cap"></use></svg><span><strong>Free Templates</strong><span>BRD, UAT, migration</span></span></a></li>
+                  </ul>
+                </div>
+                <div class="cx-mega__feature">
+                  <strong>Prefer to talk?</strong>
+                  <p>A free call with a senior consultant. We'll listen and point you to the right next step.</p>
+                  <a class="cx-link" href="../discovery-call.html">Book a Free Discovery Call <svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-arrow"></use></svg></a>
+                </div>
+              </div>
+              <div class="cx-mega__foot">
+                <a class="cx-link" href="../resources.html">All resources <svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-arrow"></use></svg></a>
+                <a class="cx-link" href="../faq.html">FAQ <svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-arrow"></use></svg></a>
+                <a class="cx-link" href="../search.html">Search the site <svg class="cx-icon" aria-hidden="true" focusable="false"><use href="#cx-i-arrow"></use></svg></a>
+              </div>
+            </div>
+          </div>
+        </li>
+
         <li class="cx-nav__item"><a class="cx-nav__link" href="../about.html">About</a></li>
         <li class="cx-nav__item"><a class="cx-nav__link" href="../contact.html">Contact</a></li>
       </ul>
