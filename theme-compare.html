@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theme comparison · Consultive</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 Inter,system-ui,sans-serif;color:#2b3340;background:#eef0f4}
+header{background:#fff;border-bottom:1px solid #dde1e8;padding:18px 28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;position:sticky;top:0;z-index:5}
+header h1{font-size:18px;margin:0 auto 0 0}
+.tabs{display:flex;gap:6px;background:#eef0f4;padding:4px;border-radius:10px}
+.tabs button{border:0;background:none;padding:8px 14px;border-radius:7px;font:600 14px Inter,system-ui,sans-serif;color:#4a5568;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;color:#111;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+main{padding:24px 28px 60px;max-width:1700px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px;margin-bottom:24px}
+.card{background:#fff;border:1px solid #dde1e8;border-radius:14px;padding:20px}
+.card h2{margin:0;font-size:17px}.card>p{margin:2px 0 14px;color:#64748b;font-size:13px}
+.row{display:grid;grid-template-columns:34px 1.2fr 1.4fr auto;gap:10px;align-items:center;padding:6px 0;border-top:1px solid #eef0f4;font-size:13px}
+.sw{width:30px;height:30px;border-radius:8px;border:1px solid rgba(0,0,0,.1)}.role{color:#64748b}.nm{font-weight:600}
+code{font:12px ui-monospace,Consolas,monospace;background:#f1f3f7;padding:2px 6px;border-radius:5px}
+.notes{background:#fff;border:1px solid #dde1e8;border-radius:14px;padding:20px 24px;margin-bottom:24px}
+.notes h2{margin:0 0 8px;font-size:16px}.notes ul{margin:0;padding-left:20px}.notes li{margin:4px 0}
+.stage{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}.stage.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pane{min-width:0}.frame{width:100%}
+.pane h3{margin:0 0 8px;font-size:14px;color:#4a5568}
+.frame{background:#fff;border:1px solid #cfd5de;border-radius:12px;overflow:hidden}
+.frame iframe{border:0;display:block;width:1280px;transform-origin:0 0}
+.hint{color:#64748b;font-size:13px;margin:0 0 14px}
+@media(max-width:900px){.stage.two{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><h1>Consultive · theme comparison (local only)</h1>
+<div class="tabs" role="group" aria-label="View">
+<button data-m="two" aria-pressed="true">Side by side</button>
+<button data-m="a" aria-pressed="false">Website theme</button>
+<button data-m="b" aria-pressed="false">Navy + copper</button></div></header>
+<main>
+<div class="cards"><div class="card"><h2>Current website theme</h2><p>Navy + teal · Space Grotesk headings · Inter body</p><div class="row"><span class="sw" style="background:#0B2545"></span><span class="role">Primary</span><span class="nm">Navy</span><code>#0B2545</code></div><div class="row"><span class="sw" style="background:#00B8A9"></span><span class="role">Accent</span><span class="nm">Teal</span><code>#00B8A9</code></div><div class="row"><span class="sw" style="background:#007A70"></span><span class="role">Accent (text/buttons)</span><span class="nm">Teal ink</span><code>#007A70</code></div><div class="row"><span class="sw" style="background:#E8A027"></span><span class="role">Warm accent</span><span class="nm">Amber</span><code>#E8A027</code></div><div class="row"><span class="sw" style="background:#714B67"></span><span class="role">Odoo only</span><span class="nm">Odoo Plum</span><code>#714B67</code></div><div class="row"><span class="sw" style="background:#4A5568"></span><span class="role">Body text</span><span class="nm">Slate</span><code>#4A5568</code></div><div class="row"><span class="sw" style="background:#F7F9FC"></span><span class="role">Background</span><span class="nm">Cloud</span><code>#F7F9FC</code></div></div><div class="card"><h2>Brand guide BI-02 theme</h2><p>Navy + copper · Inter only · warm off-white</p><div class="row"><span class="sw" style="background:#1B2A4A"></span><span class="role">Primary</span><span class="nm">Obsidian navy</span><code>#1B2A4A</code></div><div class="row"><span class="sw" style="background:#C1712F"></span><span class="role">Accent</span><span class="nm">Copper</span><code>#C1712F</code></div><div class="row"><span class="sw" style="background:#9A5219"></span><span class="role">Accent (text/buttons)</span><span class="nm">Copper dark *</span><code>#9A5219</code></div><div class="row"><span class="sw" style="background:#C1712F"></span><span class="role">Warm accent</span><span class="nm">(none: locked 5-colour system)</span><code>#C1712F</code></div><div class="row"><span class="sw" style="background:#714B67"></span><span class="role">Odoo only</span><span class="nm">Odoo Plum</span><code>#714B67</code></div><div class="row"><span class="sw" style="background:#2E2E2E"></span><span class="role">Body text</span><span class="nm">Charcoal</span><code>#2E2E2E</code></div><div class="row"><span class="sw" style="background:#F4F2EC"></span><span class="role">Background</span><span class="nm">Off white</span><code>#F4F2EC</code></div></div></div>
+<section class="notes"><h2>What actually changes</h2><ul>
+<li><b>Mood:</b> teal on navy feels techy and fresh. Copper on navy feels warmer, more established and more "advisory".</li>
+<li><b>Headings:</b> the website theme uses Space Grotesk. The brand guide uses Inter only, so headings look plainer and more corporate.</li>
+<li><b>Backgrounds:</b> the website uses a cool grey-white. The brand guide uses a warm off-white (#F4F2EC).</li>
+<li><b>Logo fit:</b> the logo's navy is #1B2A4A, so the brand-guide theme matches the logo wordmark exactly. The website navy (#0B2545) is slightly darker and bluer.</li>
+<li><b>Odoo purple:</b> the website's plum is exactly Odoo's own purple, so it is kept only next to Odoo mentions in both themes.</li>
+<li><b>* Two small deviations in the copper test:</b> copper (#C1712F) is too light for white button text and for small text on navy (about 3.7 to 3.9 : 1, below the 4.5 : 1 target). The theme uses a darker copper (#9A5219) for buttons and links on white, and a lighter tint (#E9A56E) for small text on navy. The brand guide forbids extra accent colours, so adopting this theme means updating the guide with those two shades.</li>
+<li><b>Colour logic:</b> the logo itself has seven colours (the seven triangles). Both themes keep those only for the 7-phase "How We Work" idea, never for page styling.</li></ul></section>
+<p class="hint">The pages below are the real homepage. Scroll inside each frame. Open the full pages: <a href="themes/website/home.html">website theme</a> · <a href="themes/copper/home.html">navy + copper</a>.</p>
+<div class="stage two" id="stage">
+<div class="pane" data-p="a"><h3>Current website theme (navy + teal)</h3><div class="frame"><iframe src="themes/website/home.html" title="Website theme" loading="eager"></iframe></div></div>
+<div class="pane" data-p="b"><h3>Brand guide BI-02 theme (navy + copper)</h3><div class="frame"><iframe src="themes/copper/home.html" title="Navy and copper theme" loading="eager"></iframe></div></div>
+</div></main>
+<script>
+(function(){
+var stage=document.getElementById('stage'),panes=[].slice.call(stage.querySelectorAll('.pane')),btns=[].slice.call(document.querySelectorAll('.tabs button')),mode='two';
+function fit(){panes.forEach(function(p){
+  if(p.hidden)return;var f=p.querySelector('.frame'),i=f.querySelector('iframe'),w=f.clientWidth,s=Math.min(1,w/1280),h=Math.max(640,Math.round(window.innerHeight*0.82/s));
+  i.style.transform='scale('+s+')';i.style.height=h+'px';f.style.height=Math.round(h*s)+'px';});}
+function set(m){mode=m;stage.className='stage'+(m==='two'?' two':'');
+  panes.forEach(function(p){p.hidden=(m!=='two'&&p.dataset.p!==m);});
+  btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===m);});fit();}
+btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.m);});});
+window.addEventListener('resize',fit);set('two');
+})();
+</script></body></html>
